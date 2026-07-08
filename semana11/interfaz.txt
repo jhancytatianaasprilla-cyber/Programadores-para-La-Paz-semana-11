@@ -1,0 +1,10 @@
+SICA DE LA PLATAFORMA
+
+La interfaz tendrC-a una secciC3n para crear una nueva causa comunitaria con un formulario que incluye: tC-tulo, descripciC3n, categorC-a y fecha.
+
+TambiC)n tendrC-a una lista de causas disponibles para que los usuarios puedan leerlas y conocer los problemas de la comunidad.
+
+Cada causa tendrC-a un botC3n de "Apoyar" y un contador que muestre cuC!ntas personas la han apoyado hasta el momento.
+
+La interfaz debe ser clara, sencilla y accesible. No debe mostrar informaciC3n privada de los usuarios como nombres completos, telC)fonos o direcciones.
+INTERFAZ BC

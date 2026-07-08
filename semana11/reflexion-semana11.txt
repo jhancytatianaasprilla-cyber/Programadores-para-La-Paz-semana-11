@@ -1,0 +1,10 @@
+Una plataforma tecnolC3gica que promueve la participaciC3n ciudadana debe tener base de datos, autenticaciC3n y protecciC3n de informaciC3n por varias razones.
+
+La base de datos es necesaria para guardar y organizar toda la informaciC3n de las causas, los apoyos y los usuarios. Sin ella no se podrC-a hacer seguimiento ni consultar datos.
+
+La autenticaciC3n de usuarios es clave para saber quiC)n participa y evitar que personas anC3nimas hagan mal uso de la plataforma. TambiC)n permite dar permisos diferentes.
+
+La protecciC3n de informaciC3n es fundamental porque se manejan datos de personas reales. Si se filtran contraseC1as, documentos o ubicaciones, se pone en riesgo la privacidad de la comunidad.
+
+Por eso los 3 elementos juntos garantizan que la plataforma sea segura, organizada y confiable para que la gente participe sin miedo.
+

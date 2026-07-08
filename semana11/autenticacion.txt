@@ -1,0 +1,10 @@
+AUTENTICACICN EN LA APLICACICN
+
+El login permite identificar a un usuario antes de darle acceso a ciertas funciones de la plataforma. Con esto cada persona tiene su cuenta.
+
+Algunas rutas deben estar protegidas porque contienen informaciC3n privada, registros internos o acciones importantes como crear o eliminar causas. Solo usuarios registrados deberC-an poder hacerlo.
+
+No se deben exponer pC:blicamente contraseC1as, documentos de identidad, telC)fonos, direcciones, correos, tokens, claves de API ni datos sensibles de la comunidad.
+
+Proteger esta informaciC3n evita riesgos de robo de identidad y uso indebido de los datos de los ciudadanos.
+

@@ -1,0 +1,28 @@
+MODELO DE DATOS - PLATAFORMA COMUNITARIA
+
+Entidad: Causa
+
+Campos principales:
+b
+ id
+ titulo
+ descripcion
+ fecha
+ categoria
+ estado
+
+PropC3sito:
+Guardar las causas comunitarias que serC!n visibles en la plataforma para que los ciudadanos puedan conocerlas y participar.
+
+
+Entidad: Apoyo
+
+Campos principales:
+ id
+ causa_id
+ usuario_id
+ fecha
+ comentario
+
+PropC3sito:
+Registrar los apoyos que recibe cada causa para hacer seguimiento a la participaciC3n ciudadana y medir el impacto de cada iniciativa.   bb   "bbb   "bbb   "bbb   "bbb   "bbb   "bbb   "bbb   "bbb   "bbb   "bb"b
